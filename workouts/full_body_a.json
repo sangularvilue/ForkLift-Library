@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "barbell_back_squat",
+      "name": "Barbell Back Squat",
+      "instructions": "Bar on upper back, squat to parallel or below.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_bench_press",
+      "name": "Barbell Bench Press",
+      "instructions": "Retract scapula, arch back slightly, lower bar to mid-chest.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_bent-over_row",
+      "name": "Barbell Bent-Over Row",
+      "instructions": "Hinge at hips, pull to lower chest. Squeeze shoulder blades.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_lateral_raise",
+      "name": "Dumbbell Lateral Raise",
+      "instructions": "Slight forward lean, raise to shoulder height.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "lateral"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_curl_lying",
+      "name": "Leg Curl (Lying)",
+      "instructions": "Curl heels toward glutes.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "plank",
+      "name": "Plank",
+      "instructions": "Hold, squeeze glutes, brace abs.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "obliques",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "full_body_a",
+      "name": "Full Body A",
+      "notes": "Squat focus + horizontal push/pull",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_back_squat",
+          "exerciseName": "Barbell Back Squat",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 120,
+          "restBetweenSetsSeconds": 120
+        },
+        {
+          "exerciseId": "barbell_bench_press",
+          "exerciseName": "Barbell Bench Press",
+          "sortOrder": 1,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "barbell_bent-over_row",
+          "exerciseName": "Barbell Bent-Over Row",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "dumbbell_lateral_raise",
+          "exerciseName": "Dumbbell Lateral Raise",
+          "sortOrder": 3,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "leg_curl_(lying)",
+          "exerciseName": "Leg Curl (Lying)",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "plank",
+          "exerciseName": "Plank",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 30,
+          "restBetweenSetsSeconds": 30
+        }
+      ]
+    }
+  ]
+}

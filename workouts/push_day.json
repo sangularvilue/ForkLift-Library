@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "barbell_bench_press",
+      "name": "Barbell Bench Press",
+      "instructions": "Retract scapula, arch back slightly, lower bar to mid-chest.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_overhead_press",
+      "name": "Dumbbell Overhead Press",
+      "instructions": "Core tight. Press straight up.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "incline_dumbbell_bench_press",
+      "name": "Incline Dumbbell Bench Press",
+      "instructions": "30-45 degree incline. Deep stretch at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": "upper"
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_lateral_raise",
+      "name": "Dumbbell Lateral Raise",
+      "instructions": "Slight forward lean, raise to shoulder height.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "lateral"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_triceps_pushdown",
+      "name": "Cable Triceps Pushdown",
+      "instructions": "Full lockout. Keep elbows pinned.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "overhead_tricep_extension",
+      "name": "Overhead Tricep Extension",
+      "instructions": "Full stretch behind head, press to lockout.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": "long-head"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "push_day",
+      "name": "Push Day",
+      "notes": "Chest, shoulders, triceps",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_bench_press",
+          "exerciseName": "Barbell Bench Press",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 120
+        },
+        {
+          "exerciseId": "dumbbell_overhead_press",
+          "exerciseName": "Dumbbell Overhead Press",
+          "sortOrder": 1,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "incline_dumbbell_bench_press",
+          "exerciseName": "Incline Dumbbell Bench Press",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 75
+        },
+        {
+          "exerciseId": "dumbbell_lateral_raise",
+          "exerciseName": "Dumbbell Lateral Raise",
+          "sortOrder": 3,
+          "targetSets": 4,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 30
+        },
+        {
+          "exerciseId": "cable_triceps_pushdown",
+          "exerciseName": "Cable Triceps Pushdown",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "overhead_tricep_extension",
+          "exerciseName": "Overhead Tricep Extension",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    }
+  ]
+}

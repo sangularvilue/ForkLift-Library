@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "barbell_hip_thrust",
+      "name": "Barbell Hip Thrust",
+      "instructions": "Upper back on bench, squeeze glutes at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_romanian_deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "instructions": "Hip hinge, bar close to legs.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "back",
+          "focusTag": "lower"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "bulgarian_split_squat_kb",
+      "name": "Bulgarian Split Squat (KB)",
+      "instructions": "12 reps per leg. Keep torso upright.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_glute_kickback",
+      "name": "Cable Glute Kickback",
+      "instructions": "Ankle strap, kick leg straight back.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hip_abductor_machine",
+      "name": "Hip Abductor Machine",
+      "instructions": "Push knees outward against pads.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abductors",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": "medius"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "walking_lunges",
+      "name": "Walking Lunges",
+      "instructions": "Alternate legs, back knee toward ground.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "standing_calf_raise",
+      "name": "Standing Calf Raise",
+      "instructions": "Full stretch at bottom, pause at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "calves",
+          "focusTag": "gastrocnemius"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "glutes_&_hamstrings",
+      "name": "Glutes & Hamstrings",
+      "notes": "Glute-focused lower body",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_hip_thrust",
+          "exerciseName": "Barbell Hip Thrust",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 75
+        },
+        {
+          "exerciseId": "barbell_romanian_deadlift",
+          "exerciseName": "Barbell Romanian Deadlift",
+          "sortOrder": 1,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "bulgarian_split_squat_(kb)",
+          "exerciseName": "Bulgarian Split Squat (KB)",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "cable_glute_kickback",
+          "exerciseName": "Cable Glute Kickback",
+          "sortOrder": 3,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "hip_abductor_machine",
+          "exerciseName": "Hip Abductor Machine",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "walking_lunges",
+          "exerciseName": "Walking Lunges",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "standing_calf_raise",
+          "exerciseName": "Standing Calf Raise",
+          "sortOrder": 6,
+          "targetSets": 3,
+          "cooldownSeconds": 30,
+          "restBetweenSetsSeconds": 30
+        }
+      ]
+    }
+  ]
+}

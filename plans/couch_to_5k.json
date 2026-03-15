@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "outdoor_run",
+      "name": "Outdoor Run",
+      "instructions": "Track distance and pace.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "calves",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "run/walk_\u2014_easy",
+      "name": "Run/Walk \u2014 Easy",
+      "notes": "Alternate 1 min run, 2 min walk x 8",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "outdoor_run",
+          "exerciseName": "Outdoor Run",
+          "sortOrder": 0,
+          "targetSets": 1,
+          "cooldownSeconds": 0,
+          "restBetweenSetsSeconds": 0
+        }
+      ]
+    },
+    {
+      "id": "run/walk_\u2014_moderate",
+      "name": "Run/Walk \u2014 Moderate",
+      "notes": "Alternate 3 min run, 1 min walk x 6",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "outdoor_run",
+          "exerciseName": "Outdoor Run",
+          "sortOrder": 0,
+          "targetSets": 1,
+          "cooldownSeconds": 0,
+          "restBetweenSetsSeconds": 0
+        }
+      ]
+    },
+    {
+      "id": "steady_run",
+      "name": "Steady Run",
+      "notes": "Continuous run at easy pace",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "outdoor_run",
+          "exerciseName": "Outdoor Run",
+          "sortOrder": 0,
+          "targetSets": 1,
+          "cooldownSeconds": 0,
+          "restBetweenSetsSeconds": 0
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "c25k",
+      "name": "Couch to 5K",
+      "totalWeeks": 8,
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "run/walk_\u2014_easy"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "run/walk_\u2014_easy"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "run/walk_\u2014_easy"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 2,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "run/walk_\u2014_easy"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "run/walk_\u2014_easy"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "run/walk_\u2014_easy"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 3,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "run/walk_\u2014_easy"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "run/walk_\u2014_easy"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "run/walk_\u2014_easy"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 4,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "run/walk_\u2014_moderate"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "run/walk_\u2014_moderate"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "run/walk_\u2014_moderate"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 5,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "run/walk_\u2014_moderate"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "run/walk_\u2014_moderate"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "run/walk_\u2014_moderate"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 6,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "run/walk_\u2014_moderate"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "run/walk_\u2014_moderate"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "run/walk_\u2014_moderate"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 7,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "steady_run"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "steady_run"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "steady_run"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 8,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "steady_run"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "steady_run"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "steady_run"
+            }
+          ],
+          "exerciseGoals": []
+        }
+      ]
+    }
+  ]
+}

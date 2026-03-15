@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "barbell_back_squat",
+      "name": "Barbell Back Squat",
+      "instructions": "Bar on upper back, squat to parallel or below.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_romanian_deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "instructions": "Hip hinge, bar close to legs.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "back",
+          "focusTag": "lower"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_press",
+      "name": "Leg Press",
+      "instructions": "Full ROM, don't lock knees at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_extension",
+      "name": "Leg Extension",
+      "instructions": "Pause at full extension.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_curl_lying",
+      "name": "Leg Curl (Lying)",
+      "instructions": "Curl heels toward glutes.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "standing_calf_raise",
+      "name": "Standing Calf Raise",
+      "instructions": "Full stretch at bottom, pause at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "calves",
+          "focusTag": "gastrocnemius"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "leg_day",
+      "name": "Leg Day",
+      "notes": "Quads, hamstrings, glutes, calves",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_back_squat",
+          "exerciseName": "Barbell Back Squat",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 120,
+          "restBetweenSetsSeconds": 150
+        },
+        {
+          "exerciseId": "barbell_romanian_deadlift",
+          "exerciseName": "Barbell Romanian Deadlift",
+          "sortOrder": 1,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 120
+        },
+        {
+          "exerciseId": "leg_press",
+          "exerciseName": "Leg Press",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "leg_extension",
+          "exerciseName": "Leg Extension",
+          "sortOrder": 3,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "leg_curl_(lying)",
+          "exerciseName": "Leg Curl (Lying)",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "standing_calf_raise",
+          "exerciseName": "Standing Calf Raise",
+          "sortOrder": 5,
+          "targetSets": 4,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    }
+  ]
+}

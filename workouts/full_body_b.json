@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "deadlift",
+      "name": "Deadlift",
+      "instructions": "Hip hinge, drive through floor. Keep back neutral.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "lower"
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_overhead_press",
+      "name": "Barbell Overhead Press",
+      "instructions": "Strict press from front rack. Lock out overhead.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "pull-ups",
+      "name": "Pull-Ups",
+      "instructions": "Wide grip, full dead hang at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": "width"
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_hip_thrust",
+      "name": "Barbell Hip Thrust",
+      "instructions": "Upper back on bench, squeeze glutes at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_curl",
+      "name": "Barbell Curl",
+      "instructions": "Keep elbows pinned, controlled negative.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_triceps_pushdown",
+      "name": "Cable Triceps Pushdown",
+      "instructions": "Full lockout. Keep elbows pinned.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "full_body_b",
+      "name": "Full Body B",
+      "notes": "Deadlift focus + vertical push/pull",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "deadlift",
+          "exerciseName": "Deadlift",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 120,
+          "restBetweenSetsSeconds": 150
+        },
+        {
+          "exerciseId": "barbell_overhead_press",
+          "exerciseName": "Barbell Overhead Press",
+          "sortOrder": 1,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "pull-ups",
+          "exerciseName": "Pull-Ups",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "barbell_hip_thrust",
+          "exerciseName": "Barbell Hip Thrust",
+          "sortOrder": 3,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "barbell_curl",
+          "exerciseName": "Barbell Curl",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "cable_triceps_pushdown",
+          "exerciseName": "Cable Triceps Pushdown",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    }
+  ]
+}

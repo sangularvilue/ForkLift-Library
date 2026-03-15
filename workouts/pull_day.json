@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "barbell_bent-over_row",
+      "name": "Barbell Bent-Over Row",
+      "instructions": "Hinge at hips, pull to lower chest. Squeeze shoulder blades.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "pull-ups",
+      "name": "Pull-Ups",
+      "instructions": "Wide grip, full dead hang at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": "width"
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "seated_cable_row",
+      "name": "Seated Cable Row",
+      "instructions": "Pull to lower chest, squeeze shoulder blades.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "face_pull",
+      "name": "Face Pull",
+      "instructions": "Pull rope to face, externally rotate.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "rear"
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_curl",
+      "name": "Barbell Curl",
+      "instructions": "Keep elbows pinned, controlled negative.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hammer_curl",
+      "name": "Hammer Curl",
+      "instructions": "Neutral grip, targets brachialis.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "forearms",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "pull_day",
+      "name": "Pull Day",
+      "notes": "Back, biceps, rear delts",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_bent-over_row",
+          "exerciseName": "Barbell Bent-Over Row",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 120
+        },
+        {
+          "exerciseId": "pull-ups",
+          "exerciseName": "Pull-Ups",
+          "sortOrder": 1,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "seated_cable_row",
+          "exerciseName": "Seated Cable Row",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 75
+        },
+        {
+          "exerciseId": "face_pull",
+          "exerciseName": "Face Pull",
+          "sortOrder": 3,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "barbell_curl",
+          "exerciseName": "Barbell Curl",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "hammer_curl",
+          "exerciseName": "Hammer Curl",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "dumbbell_overhead_press",
+      "name": "Dumbbell Overhead Press",
+      "instructions": "Core tight. Press straight up.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "pull-ups",
+      "name": "Pull-Ups",
+      "instructions": "Wide grip, full dead hang at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": "width"
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_row",
+      "name": "Dumbbell Row",
+      "instructions": "One arm, brace on bench. Pull to hip.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_lateral_raise",
+      "name": "Dumbbell Lateral Raise",
+      "instructions": "Slight forward lean, raise to shoulder height.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "lateral"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "rear_delt_fly_dumbbell",
+      "name": "Rear Delt Fly (Dumbbell)",
+      "instructions": "Bent over, raise to sides.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "rear"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hammer_curl",
+      "name": "Hammer Curl",
+      "instructions": "Neutral grip, targets brachialis.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "forearms",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_triceps_pushdown",
+      "name": "Cable Triceps Pushdown",
+      "instructions": "Full lockout. Keep elbows pinned.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "upper_body_sculpt",
+      "name": "Upper Body Sculpt",
+      "notes": "Shoulders, back, arms for definition",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "dumbbell_overhead_press",
+          "exerciseName": "Dumbbell Overhead Press",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 75
+        },
+        {
+          "exerciseId": "pull-ups",
+          "exerciseName": "Pull-Ups",
+          "sortOrder": 1,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 75
+        },
+        {
+          "exerciseId": "dumbbell_row",
+          "exerciseName": "Dumbbell Row",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 75,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "dumbbell_lateral_raise",
+          "exerciseName": "Dumbbell Lateral Raise",
+          "sortOrder": 3,
+          "targetSets": 4,
+          "cooldownSeconds": 30,
+          "restBetweenSetsSeconds": 30
+        },
+        {
+          "exerciseId": "rear_delt_fly_(dumbbell)",
+          "exerciseName": "Rear Delt Fly (Dumbbell)",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 30,
+          "restBetweenSetsSeconds": 30
+        },
+        {
+          "exerciseId": "hammer_curl",
+          "exerciseName": "Hammer Curl",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "cable_triceps_pushdown",
+          "exerciseName": "Cable Triceps Pushdown",
+          "sortOrder": 6,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    }
+  ]
+}

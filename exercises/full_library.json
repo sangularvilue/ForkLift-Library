@@ -1,0 +1,866 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "barbell_bench_press",
+      "name": "Barbell Bench Press",
+      "instructions": "Retract scapula, arch back slightly, lower bar to mid-chest.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "incline_dumbbell_bench_press",
+      "name": "Incline Dumbbell Bench Press",
+      "instructions": "30-45 degree incline. Deep stretch at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": "upper"
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_overhead_press",
+      "name": "Dumbbell Overhead Press",
+      "instructions": "Core tight. Press straight up.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_lateral_raise",
+      "name": "Dumbbell Lateral Raise",
+      "instructions": "Slight forward lean, raise to shoulder height.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "lateral"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_triceps_pushdown",
+      "name": "Cable Triceps Pushdown",
+      "instructions": "Full lockout. Keep elbows pinned.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "overhead_tricep_extension",
+      "name": "Overhead Tricep Extension",
+      "instructions": "Full stretch behind head, press to lockout.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": "long-head"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_bent-over_row",
+      "name": "Barbell Bent-Over Row",
+      "instructions": "Hinge at hips, pull to lower chest. Squeeze shoulder blades.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "pull-ups",
+      "name": "Pull-Ups",
+      "instructions": "Wide grip, full dead hang at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": "width"
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "chin-ups",
+      "name": "Chin-Ups",
+      "instructions": "Supinated grip, pull chin over bar.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "seated_cable_row",
+      "name": "Seated Cable Row",
+      "instructions": "Pull to lower chest, squeeze shoulder blades.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "face_pull",
+      "name": "Face Pull",
+      "instructions": "Pull rope to face, externally rotate.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "rear"
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_curl",
+      "name": "Barbell Curl",
+      "instructions": "Keep elbows pinned, controlled negative.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hammer_curl",
+      "name": "Hammer Curl",
+      "instructions": "Neutral grip, targets brachialis.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "forearms",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_back_squat",
+      "name": "Barbell Back Squat",
+      "instructions": "Bar on upper back, squat to parallel or below.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "front_squat",
+      "name": "Front Squat",
+      "instructions": "Bar on front delts, elbows high. Quad-dominant.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_romanian_deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "instructions": "Hip hinge, bar close to legs.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "back",
+          "focusTag": "lower"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_press",
+      "name": "Leg Press",
+      "instructions": "Full ROM, don't lock knees at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_extension",
+      "name": "Leg Extension",
+      "instructions": "Pause at full extension.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_curl_lying",
+      "name": "Leg Curl (Lying)",
+      "instructions": "Curl heels toward glutes.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "standing_calf_raise",
+      "name": "Standing Calf Raise",
+      "instructions": "Full stretch at bottom, pause at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "calves",
+          "focusTag": "gastrocnemius"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "deadlift",
+      "name": "Deadlift",
+      "instructions": "Hip hinge, drive through floor. Keep back neutral.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "lower"
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_overhead_press",
+      "name": "Barbell Overhead Press",
+      "instructions": "Strict press from front rack. Lock out overhead.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_hip_thrust",
+      "name": "Barbell Hip Thrust",
+      "instructions": "Upper back on bench, squeeze glutes at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "bulgarian_split_squat_kb",
+      "name": "Bulgarian Split Squat (KB)",
+      "instructions": "12 reps per leg. Keep torso upright.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "plank",
+      "name": "Plank",
+      "instructions": "Hold, squeeze glutes, brace abs.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "obliques",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_row",
+      "name": "Dumbbell Row",
+      "instructions": "One arm, brace on bench. Pull to hip.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "arnold_press",
+      "name": "Arnold Press",
+      "instructions": "Start palms facing you, rotate as you press.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "lateral"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_fly",
+      "name": "Cable Fly",
+      "instructions": "Constant tension, bring hands together.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": "inner"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_lateral_raise",
+      "name": "Cable Lateral Raise",
+      "instructions": "Constant tension from cable.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "lateral"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "incline_dumbbell_curl",
+      "name": "Incline Dumbbell Curl",
+      "instructions": "45 degree incline. Deep stretch.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": "long-head"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_overhead_tricep_extension",
+      "name": "Cable Overhead Tricep Extension",
+      "instructions": "Face away, press rope overhead.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": "long-head"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "walking_lunges",
+      "name": "Walking Lunges",
+      "instructions": "Alternate legs, back knee toward ground.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "seated_leg_curl",
+      "name": "Seated Leg Curl",
+      "instructions": "Great hamstring isolation.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "seated_calf_raise",
+      "name": "Seated Calf Raise",
+      "instructions": "Knees bent targets soleus.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "calves",
+          "focusTag": "soleus"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hanging_knee_raise",
+      "name": "Hanging Knee Raise",
+      "instructions": "Curl pelvis up, control swing.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": "lower"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hanging_leg_raise",
+      "name": "Hanging Leg Raise",
+      "instructions": "Raise straight legs to parallel.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": "lower"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "skull_crushers_lying_tricep_extension",
+      "name": "Skull Crushers (Lying Tricep Extension)",
+      "instructions": "Lower to forehead, extend to lockout.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": "long-head"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "sumo_deadlift",
+      "name": "Sumo Deadlift",
+      "instructions": "Wide stance, grip inside knees.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "nordic_hamstring_curl",
+      "name": "Nordic Hamstring Curl",
+      "instructions": "Eccentric hamstring focus.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "ab_rollout",
+      "name": "Ab Rollout",
+      "instructions": "Roll out, keep core tight.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "ez_bar_curl",
+      "name": "EZ Bar Curl",
+      "instructions": "Angled grip, standard curl motion.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "close-grip_bench_press",
+      "name": "Close-Grip Bench Press",
+      "instructions": "Hands shoulder width, elbows tucked.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "chest",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_glute_kickback",
+      "name": "Cable Glute Kickback",
+      "instructions": "Ankle strap, kick leg straight back.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hip_abductor_machine",
+      "name": "Hip Abductor Machine",
+      "instructions": "Push knees outward against pads.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abductors",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": "medius"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hip_adductor_machine",
+      "name": "Hip Adductor Machine",
+      "instructions": "Squeeze knees together.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "adductors",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "goblet_squat",
+      "name": "Goblet Squat",
+      "instructions": "Hold dumbbell at chest.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_crunch",
+      "name": "Cable Crunch",
+      "instructions": "Curl ribcage toward pelvis.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "russian_twist",
+      "name": "Russian Twist",
+      "instructions": "Rotate side to side with weight.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "obliques",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "side_plank",
+      "name": "Side Plank",
+      "instructions": "Hold on one forearm, hips up.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "obliques",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "kettlebell_swing",
+      "name": "Kettlebell Swing",
+      "instructions": "Hip hinge, power from hips.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "mountain_climbers",
+      "name": "Mountain Climbers",
+      "instructions": "Drive knees to chest alternating.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "jump_rope",
+      "name": "Jump Rope",
+      "instructions": "Light bounce, wrists drive the rope.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "calves",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "bicycle_crunch",
+      "name": "Bicycle Crunch",
+      "instructions": "Elbow to opposite knee, controlled.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "obliques",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dead_bug",
+      "name": "Dead Bug",
+      "instructions": "Extend opposite arm/leg.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "abdominals",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "glute_bridge",
+      "name": "Glute Bridge",
+      "instructions": "Drive hips up, squeeze glutes.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "rear_delt_fly_dumbbell",
+      "name": "Rear Delt Fly (Dumbbell)",
+      "instructions": "Bent over, raise to sides.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "rear"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "outdoor_run",
+      "name": "Outdoor Run",
+      "instructions": "Track distance and pace.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "calves",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ]
+}

@@ -1,0 +1,713 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-15T12:50:59Z",
+  "exercises": [
+    {
+      "id": "barbell_bench_press",
+      "name": "Barbell Bench Press",
+      "instructions": "Retract scapula, arch back slightly, lower bar to mid-chest.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_overhead_press",
+      "name": "Dumbbell Overhead Press",
+      "instructions": "Core tight. Press straight up.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "incline_dumbbell_bench_press",
+      "name": "Incline Dumbbell Bench Press",
+      "instructions": "30-45 degree incline. Deep stretch at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "chest",
+          "focusTag": "upper"
+        },
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "front"
+        },
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "dumbbell_lateral_raise",
+      "name": "Dumbbell Lateral Raise",
+      "instructions": "Slight forward lean, raise to shoulder height.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "lateral"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "cable_triceps_pushdown",
+      "name": "Cable Triceps Pushdown",
+      "instructions": "Full lockout. Keep elbows pinned.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "overhead_tricep_extension",
+      "name": "Overhead Tricep Extension",
+      "instructions": "Full stretch behind head, press to lockout.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "triceps",
+          "focusTag": "long-head"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_bent-over_row",
+      "name": "Barbell Bent-Over Row",
+      "instructions": "Hinge at hips, pull to lower chest. Squeeze shoulder blades.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "pull-ups",
+      "name": "Pull-Ups",
+      "instructions": "Wide grip, full dead hang at bottom.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "lats",
+          "focusTag": "width"
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "seated_cable_row",
+      "name": "Seated Cable Row",
+      "instructions": "Pull to lower chest, squeeze shoulder blades.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "back",
+          "focusTag": "thickness"
+        },
+        {
+          "muscleGroup": "lats",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "face_pull",
+      "name": "Face Pull",
+      "instructions": "Pull rope to face, externally rotate.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "shoulders",
+          "focusTag": "rear"
+        },
+        {
+          "muscleGroup": "traps",
+          "focusTag": "width"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_curl",
+      "name": "Barbell Curl",
+      "instructions": "Keep elbows pinned, controlled negative.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "hammer_curl",
+      "name": "Hammer Curl",
+      "instructions": "Neutral grip, targets brachialis.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "biceps",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "forearms",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_back_squat",
+      "name": "Barbell Back Squat",
+      "instructions": "Bar on upper back, squat to parallel or below.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "barbell_romanian_deadlift",
+      "name": "Barbell Romanian Deadlift",
+      "instructions": "Hip hinge, bar close to legs.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "back",
+          "focusTag": "lower"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_press",
+      "name": "Leg Press",
+      "instructions": "Full ROM, don't lock knees at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        },
+        {
+          "muscleGroup": "glutes",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_extension",
+      "name": "Leg Extension",
+      "instructions": "Pause at full extension.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "quads",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "leg_curl_lying",
+      "name": "Leg Curl (Lying)",
+      "instructions": "Curl heels toward glutes.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "hamstrings",
+          "focusTag": null
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    },
+    {
+      "id": "standing_calf_raise",
+      "name": "Standing Calf Raise",
+      "instructions": "Full stretch at bottom, pause at top.",
+      "muscleGroups": [
+        {
+          "muscleGroup": "calves",
+          "focusTag": "gastrocnemius"
+        }
+      ],
+      "createdAt": "2026-03-15T12:50:59Z"
+    }
+  ],
+  "templates": [
+    {
+      "id": "push_day",
+      "name": "Push Day",
+      "notes": "Chest, shoulders, triceps",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_bench_press",
+          "exerciseName": "Barbell Bench Press",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 120
+        },
+        {
+          "exerciseId": "dumbbell_overhead_press",
+          "exerciseName": "Dumbbell Overhead Press",
+          "sortOrder": 1,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "incline_dumbbell_bench_press",
+          "exerciseName": "Incline Dumbbell Bench Press",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 75
+        },
+        {
+          "exerciseId": "dumbbell_lateral_raise",
+          "exerciseName": "Dumbbell Lateral Raise",
+          "sortOrder": 3,
+          "targetSets": 4,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 30
+        },
+        {
+          "exerciseId": "cable_triceps_pushdown",
+          "exerciseName": "Cable Triceps Pushdown",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "overhead_tricep_extension",
+          "exerciseName": "Overhead Tricep Extension",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    },
+    {
+      "id": "pull_day",
+      "name": "Pull Day",
+      "notes": "Back, biceps, rear delts",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_bent-over_row",
+          "exerciseName": "Barbell Bent-Over Row",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 120
+        },
+        {
+          "exerciseId": "pull-ups",
+          "exerciseName": "Pull-Ups",
+          "sortOrder": 1,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "seated_cable_row",
+          "exerciseName": "Seated Cable Row",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 75
+        },
+        {
+          "exerciseId": "face_pull",
+          "exerciseName": "Face Pull",
+          "sortOrder": 3,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        },
+        {
+          "exerciseId": "barbell_curl",
+          "exerciseName": "Barbell Curl",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "hammer_curl",
+          "exerciseName": "Hammer Curl",
+          "sortOrder": 5,
+          "targetSets": 3,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    },
+    {
+      "id": "leg_day",
+      "name": "Leg Day",
+      "notes": "Quads, hamstrings, glutes, calves",
+      "createdAt": "2026-03-15T12:50:59Z",
+      "exercises": [
+        {
+          "exerciseId": "barbell_back_squat",
+          "exerciseName": "Barbell Back Squat",
+          "sortOrder": 0,
+          "targetSets": 4,
+          "cooldownSeconds": 120,
+          "restBetweenSetsSeconds": 150
+        },
+        {
+          "exerciseId": "barbell_romanian_deadlift",
+          "exerciseName": "Barbell Romanian Deadlift",
+          "sortOrder": 1,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 120
+        },
+        {
+          "exerciseId": "leg_press",
+          "exerciseName": "Leg Press",
+          "sortOrder": 2,
+          "targetSets": 3,
+          "cooldownSeconds": 90,
+          "restBetweenSetsSeconds": 90
+        },
+        {
+          "exerciseId": "leg_extension",
+          "exerciseName": "Leg Extension",
+          "sortOrder": 3,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "leg_curl_(lying)",
+          "exerciseName": "Leg Curl (Lying)",
+          "sortOrder": 4,
+          "targetSets": 3,
+          "cooldownSeconds": 60,
+          "restBetweenSetsSeconds": 60
+        },
+        {
+          "exerciseId": "standing_calf_raise",
+          "exerciseName": "Standing Calf Raise",
+          "sortOrder": 5,
+          "targetSets": 4,
+          "cooldownSeconds": 45,
+          "restBetweenSetsSeconds": 45
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "id": "ppl_6day",
+      "name": "Push/Pull/Legs 6-Day Split",
+      "totalWeeks": 8,
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 2,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 3,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 4,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 5,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 6,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 7,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        },
+        {
+          "weekNumber": 8,
+          "dayTemplates": [
+            {
+              "dayOfWeek": 2,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 3,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 4,
+              "templateId": "leg_day"
+            },
+            {
+              "dayOfWeek": 5,
+              "templateId": "push_day"
+            },
+            {
+              "dayOfWeek": 6,
+              "templateId": "pull_day"
+            },
+            {
+              "dayOfWeek": 7,
+              "templateId": "leg_day"
+            }
+          ],
+          "exerciseGoals": []
+        }
+      ]
+    }
+  ]
+}

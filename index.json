@@ -1,0 +1,99 @@
+{
+  "name": "ForkLift Community Library",
+  "description": "Official collection of exercises, workouts, and training plans for ForkLift",
+  "exercises": [
+    {
+      "name": "Full Exercise Library",
+      "filename": "full_library.json",
+      "description": "120+ exercises with muscle groups and instructions"
+    }
+  ],
+  "workouts": [
+    {
+      "name": "Push Day",
+      "filename": "push_day.json",
+      "description": "Chest, shoulders, triceps",
+      "exerciseCount": 6
+    },
+    {
+      "name": "Pull Day",
+      "filename": "pull_day.json",
+      "description": "Back, biceps, rear delts",
+      "exerciseCount": 6
+    },
+    {
+      "name": "Leg Day",
+      "filename": "leg_day.json",
+      "description": "Quads, hamstrings, glutes, calves",
+      "exerciseCount": 6
+    },
+    {
+      "name": "Full Body A",
+      "filename": "full_body_a.json",
+      "description": "Squat focus + horizontal push/pull",
+      "exerciseCount": 6
+    },
+    {
+      "name": "Full Body B",
+      "filename": "full_body_b.json",
+      "description": "Deadlift focus + vertical push/pull",
+      "exerciseCount": 6
+    },
+    {
+      "name": "Glutes & Hamstrings",
+      "filename": "glutes_hamstrings.json",
+      "description": "Glute-focused lower body",
+      "exerciseCount": 7
+    },
+    {
+      "name": "Upper Body Sculpt",
+      "filename": "upper_sculpt.json",
+      "description": "Shoulders, back, and arms for definition",
+      "exerciseCount": 7
+    }
+  ],
+  "plans": [
+    {
+      "name": "5-Day Hypertrophy Block",
+      "filename": "hypertrophy_5day.json",
+      "description": "4-week block with rep wave progression (15→11→8→5)",
+      "weeks": 4
+    },
+    {
+      "name": "Push/Pull/Legs 6-Day Split",
+      "filename": "ppl_6day.json",
+      "description": "Classic PPL twice per week for 8 weeks",
+      "weeks": 8
+    },
+    {
+      "name": "Upper/Lower 4-Day Split",
+      "filename": "upper_lower_4day.json",
+      "description": "Strength + volume days, 8 weeks",
+      "weeks": 8
+    },
+    {
+      "name": "3-Day Full Body Strength",
+      "filename": "full_body_3day.json",
+      "description": "Beginner/intermediate A/B/C rotation, 6 weeks",
+      "weeks": 6
+    },
+    {
+      "name": "Couch to 5K",
+      "filename": "couch_to_5k.json",
+      "description": "8-week beginner running plan with distance goals",
+      "weeks": 8
+    },
+    {
+      "name": "4-Day Powerbuilding",
+      "filename": "powerbuilding_4day.json",
+      "description": "Heavy compounds + hypertrophy, 8 weeks",
+      "weeks": 8
+    },
+    {
+      "name": "Sculpt & Tone — 4 Day",
+      "filename": "sculpt_tone_4day.json",
+      "description": "Glute/core focus + lean muscle, 6 weeks",
+      "weeks": 6
+    }
+  ]
+}
